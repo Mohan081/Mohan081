@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="assets/Mohan_banner.png"
+    src="assests/Mohan_banner.png"
     width="100%"
     alt="Mohan - Developer Banner"
   />
@@ -13,23 +13,6 @@
   />
 </p>
 
-
-
-<h1 align="center">⚡I'M MOHAN.</h1>
-
-<h3 align="center">CODE NERD</h3>
-
-<p align="center">
-  Turning curiosity into code, and ideas into reality.
-</p>
-
-<p align="center">
-  <code>LEARN</code> → <code>BUILD</code> → <code>DEBUG</code> → <code>REPEAT</code>
-</p>
-
-<p align="center">
-  <i>Engineering the future, one line at a time.</i>
-</p>
 
 
 ---
