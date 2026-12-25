@@ -1,13 +1,23 @@
 <p align="center">
-  <img src="assets/futuristic-banner.png"
-       width="100%"
-       alt="Mohan's futuristic developer banner">
+  <img
+    src="assets/mohan-banner.png"
+    width="100%"
+    alt="Mohan - Developer Banner"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=1000&lines=FULL-STACK+DEVELOPER+%F0%9F%9A%80;SYSTEM+DESIGN+EXPLORER+%F0%9F%8C%90;LEETCODE+ENTHUSIAST+%F0%9F%8E%AF;CODE+NERD;LEARN+%E2%80%A2+BUILD+%E2%80%A2+DEBUG+%E2%80%A2+REPEAT"
+    alt="Mohan's developer identity"
+  />
 </p>
 
 
-<h1 align="center">⚡ HELLO, WORLD. I'M MOHAN.</h1>
 
-<h3 align="center">CSE STUDENT · CODE NERD</h3>
+<h1 align="center">⚡I'M MOHAN.</h1>
+
+<h3 align="center">CODE NERD</h3>
 
 <p align="center">
   Turning curiosity into code, and ideas into reality.
