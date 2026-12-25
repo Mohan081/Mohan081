@@ -1,26 +1,25 @@
+<p align="center">
+  <img src="assets/futuristic-banner.png"
+       width="100%"
+       alt="Mohan's futuristic developer banner">
+</p>
+
 
 <h1 align="center">⚡ HELLO, WORLD. I'M MOHAN.</h1>
 
-<h3 align="center">
-  CSE STUDENT · CODE NERD
-</h3>
+<h3 align="center">CSE STUDENT · CODE NERD</h3>
 
 <p align="center">
   Turning curiosity into code, and ideas into reality.
 </p>
 
 <p align="center">
-  <code>LEARN</code> →
-  <code>BUILD</code> →
-  <code>DEBUG</code> →
-  <code>REPEAT</code>
+  <code>LEARN</code> → <code>BUILD</code> → <code>DEBUG</code> → <code>REPEAT</code>
 </p>
 
 <p align="center">
-  <sub>Engineering the future, one line at a time.</sub>
+  <i>Engineering the future, one line at a time.</i>
 </p>
-
-
 
 
 ---
@@ -104,6 +103,17 @@ public:
   <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohan081&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
 </p>
 
+
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Mohan081/Mohan081/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
 
 
 
