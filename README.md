@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="assets/mohan-banner.png"
+    src="assets/Mohan_banner.png"
     width="100%"
     alt="Mohan - Developer Banner"
   />
