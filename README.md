@@ -87,14 +87,25 @@ public:
 </table>
 
 
-
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Mohan081&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
-
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohan081&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+  <img
+    width="70%"
+    src="https://github-stats-extended.vercel.app/api?username=Mohan081&commits_year=2026&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF"
+    alt="Mohan's GitHub Statistics"
+  />
 </p>
+
+<p align="center">
+  <img
+    width="55%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohan081&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
+    alt="Mohan's Most Used Languages"
+  />
+</p>
+
+
 
 
 
