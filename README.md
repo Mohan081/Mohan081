@@ -20,18 +20,23 @@
 ## 👨‍💻 About Me
 
 ```cpp
-class Mohan {
-public:
-    string role = "CSE Student";
-    string identity = "Code Nerd";
+const mohan = {
+    pronouns: "He/Him",
+    location: "India 🇮🇳",
+    currentFocus: "Building Full-Stack Skills 🚀",
+    learning: [ "React & TypeScript","Data Structures & Algorithms" ],
+    interests: ["Problem Solving","Web Development","Building Cool Projects"],
+    motto: "Think. Build. Break. Learn. Repeat. ⚡",
 
-    string currentlyLearning[] = {
-        "C++",
-        "Data Structures & Algorithms",
-        "Web Development"
-    };
-
-    string mindset = "Understand. Build. Improve.";
+    lifeLoop: function() {
+        while (alive) {
+            learn();
+            build();
+            debug();
+            improve();
+            repeat();
+        }
+    }
 };
 ```
 
